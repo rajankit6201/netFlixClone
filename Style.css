@@ -2,35 +2,21 @@
     margin: 0px;
     padding: 0px;
 }
-.navbar{
+.background{
     display: flex;
     width: 100%;
     height: 100%;
-    position: absolute;
-}
-.backgroundImage{
     position: relative;
-    display: flex;
-    height: 110%;
-    width: 100%;
-    background-size: 150% 150%;
-    filter: brightness(40%);    
-     
 }
 
 
 .image{
     background-image: url(./backGroundImage.jpeg);
     width: 150%;
-    height: 100%;
+    height: 110%;
     transform :rotate(-0deg);
 }
- .netflicLogo{
-    position: relative;
 
-
-
-} 
   .Tranding{
     box-sizing: border-box;
     margin: auto;
@@ -42,7 +28,6 @@
     align-content: center;
    
     border-color: red;
-    border: solid .25rem transparent;
     border-top-left-radius: 50% 50%; 
     border-top-right-radius: 50% 50%; 
     
@@ -57,16 +42,26 @@
 
  } 
 
-  .TextContainer{
-    box-sizing: border-box;
+ #paragraph{
+     color: #ffffff;
+     font-size: 1.5rem;
+     display: inline;
+     padding-left: 2%;
+     text-shadow: 4px;
+     font-weight: 900;
+ }
+
+ .navbar{
+    border: 10px solid black;
+    height: 10%;
     width: 100%;
-    height: 100vh;
-    border: 2px solid white;
-    background-color: black;
- } 
- 
-.dummy{
-    height: 400vh;
-    width: 100%;
-    background-color: lightcyan;
-}
+    position: relative;
+    
+
+ }
+
+ .logo{
+    position: absolute;
+   height: 5vh;
+   width: 5vw;
+ }
