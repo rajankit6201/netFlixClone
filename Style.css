@@ -1,67 +1,459 @@
-*{
-    margin: 0px;
-    padding: 0px;
-}
-.background{
-    display: flex;
-    width: 100%;
-    height: 100%;
-    position: relative;
+* {
+  margin: 0px;
+  padding: 0px;
+  background-color: rgb(0, 0, 0);
 }
 
+.rootnav {
+  height: 113vh;
+  width: 100vw;
+  background-size: cover;
+  background-position: center;
+  background-image: url(./HomePageBackground.jpg);
+  /* filter: brightness(40%); */
 
-.image{
-    background-image: url(./backGroundImage.jpeg);
-    width: 150%;
-    height: 110%;
-    transform :rotate(-0deg);
+
 }
 
-  .Tranding{
-    box-sizing: border-box;
-    margin: auto;
-    height: 15%;
-    top: 0px;
-    position: absolute;
-    margin-top: 46.6%;
-    width: 100%;
-    align-content: center;
-   
-    border-color: red;
-    border-top-left-radius: 50% 50%; 
-    border-top-right-radius: 50% 50%; 
-    
-    background-color: red;
-    border-width: 10px;
-    border: solid .25rem green;
-    border-bottom: none;
-    border-left: none;
-    border-right: none;
+.navbar {
+  background-color: transparent;
+  display: flex;
+  position: relative;
+  justify-content: center;
+  /* Centers content horizontally */
+  align-items: center;
+  height: 15vh;
+  width: 100vw;
+  border: red;
+  border-width: 2px;
+  position: relative;
+}
 
- background: radial-gradient(100% 510% at 50% -420%, rgba(27, 64, 212, 0.4) 80%, rgba(147, 140, 140, 0.1) 100%), black;
+#lang {
+  background-color: transparent;
+  box-sizing: border-box;
+  color: whitesmoke;
+  font-weight: 500;
+  border: 0.5px solid rgb(255, 255, 255);
+  display: inline;
+  margin-left: 60%;
+  padding: 0.5% 1%;
+  filter: brightness(100%);
+}
 
- } 
+#signIn {
+  box-sizing: border-box;
+  position: absolute;
+  background-color: rgb(255, 0, 0);
+  color: whitesmoke;
+  font-weight: 750;
+  border-radius: 11%;
+  margin-left: 73%;
+  width: 4.3%;
+  height: 30%;
+  filter: brightness(100%);
 
- #paragraph{
-     color: #ffffff;
-     font-size: 1.5rem;
-     display: inline;
-     padding-left: 2%;
-     text-shadow: 4px;
-     font-weight: 900;
- }
+}
 
- .navbar{
-    border: 10px solid black;
-    height: 10%;
-    width: 100%;
-    position: relative;
-    
+#nextlix {
+  background-color: transparent;
+  height: 10;
+  width: 10%;
+  margin-left: -250px;
+  color: rgb(229, 9, 20);
+  ;
+  margin-top: -10px;
+  filter: brightness(100%);
+}
 
- }
+.textContainer {
+  background-color: transparent;
+  width: 50vw;
+  margin-top: 18vh;
+  height: 75vh;
+  margin-left: auto;
+  margin-right: auto;
+  color: #ffffff;
+}
 
- .logo{
-    position: absolute;
-   height: 5vh;
-   width: 5vw;
- }
+.heading {
+  background-color: transparent;
+  font-size: 4rem;
+  font-weight: 900;
+  font: bold;
+  text-align: center;
+}
+
+.subHeading {
+  background-color: transparent;
+  font-size: 1.5rem;
+  text-align: center;
+  margin-top: 1.5%;
+  margin-bottom: 2.4%;
+}
+
+.paragraph {
+  background-color: transparent;
+  margin-top: 4.5px;
+  margin-bottom: 2%;
+  text-align: center;
+}
+
+.input {
+  background-color: transparent;
+  height: 6vh;
+  width: 30vw;
+  text-align: center;
+  size: 1.5rem;
+  border: 0.2px solid rgb(146, 141, 141);
+
+}
+
+.button {
+  background-color: transparent;
+  height: 7vh;
+  width: 13vw;
+  font-size: 1.5rem;
+  color: white;
+  font-weight: 700;
+  background-color: rgb(229, 9, 20);
+  text-align: center;
+  margin-left: 1.2%;
+  border-radius: 5px;
+
+}
+
+.center {
+  background-color: transparent;
+  text-align: center;
+}
+
+
+.Tranding {
+  box-sizing: border-box;
+  margin: auto;
+  height: 18%;
+  top: 0px;
+  position: absolute;
+  margin-top: 45.6%;
+  width: 100%;
+  align-content: center;
+
+  border-color: red;
+  border-top-left-radius: 50% 50%;
+  border-top-right-radius: 50% 50%;
+
+  background-color: red;
+  border-width: 10px;
+  border: solid .25rem rgb(255, 3, 3);
+  border-bottom: none;
+  border-left: none;
+  border-right: none;
+  background: radial-gradient(100% 510% at 50% -420%, rgba(14, 48, 183, 0.501) 80%, rgba(0, 0, 0, 0.1) 100%), rgb(5, 5, 5);
+
+}
+
+#tcontain {
+  color: white;
+  margin-left: 2%;
+  margin-top: 1%;
+  font-size: 2.2rem;
+}
+
+
+
+#paragraph {
+  color: #ffffff;
+  font-size: 1.5rem;
+  display: inline;
+  padding-left: 2%;
+  text-shadow: 4px;
+  font-weight: 900;
+}
+
+
+.movies {
+  display: flex;
+  justify-content: space-evenly;
+  width: 90vw;
+  height: 50vh;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: black;
+
+}
+
+.image1 {
+  display: flex;
+  align-items: flex-end;
+  margin-top: auto;
+  margin-bottom: auto;
+  height: 85%;
+  width: 12%;
+  background-image: url(.//jolly.webp);
+  background-size: cover;
+  background-position: center;
+  transition: box-shadow 1s ease-in-out;
+  transition-delay: 1s;
+}
+
+.image1:hover {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.image2 {
+  display: flex;
+  align-items: flex-end;
+  margin-top: auto;
+  margin-bottom: auto;
+  height: 85%;
+  width: 12%;
+  background-image: url(./delhiCrime.webp);
+  background-size: cover;
+  background-position: center;
+}
+
+.image3 {
+  display: flex;
+  align-items: flex-end;
+  margin-top: auto;
+  margin-bottom: auto;
+  height: 85%;
+  width: 12%;
+  background-image: url(./narshima.webp);
+  background-size: cover;
+  background-position: center;
+}
+
+.image4 {
+  display: flex;
+  align-items: flex-end;
+  margin-top: auto;
+  margin-bottom: auto;
+  height: 85%;
+  width: 12%;
+  background-image: url(./saiyara.webp);
+  background-size: cover;
+  background-position: center;
+}
+
+.image5 {
+  display: flex;
+  align-items: flex-end;
+  margin-top: auto;
+  margin-bottom: auto;
+  height: 85%;
+  width: 12%;
+  background-image: url(./doode.webp);
+  background-size: cover;
+  background-position: center;
+}
+
+
+.number {
+  font-size: 9rem;
+  color: black;
+  background-color: transparent;
+  font-weight: 900;
+  margin-left: -15%;
+  text-shadow:
+    -1px -1px 0 rgb(255, 255, 255),
+    /* Top-left shadow */
+    1px -1px 0 rgb(255, 255, 255),
+    /* Top-right shadow */
+    -1px 1px 0 white,
+    /* Bottom-left shadow */
+    1px 1px 0 white;
+  /* Bottom-right shadow */
+
+}
+
+.moreReson {
+  color: white;
+  font-size: 1.5rem;
+  margin-left: 10%;
+  margin-top: 2.5%;
+
+}
+
+.conectionContaine {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  /* Centers content horizontally */
+  align-items: center;
+  justify-content: space-evenly;
+  margin-left: auto;
+  margin-right: auto;
+  height: 50vh;
+  width: 80vw;
+}
+
+.connection1 {
+  height: 80%;
+  width: 17.6vw;
+  color: white;
+  background: linear-gradient(#18142f, #361829);
+  border-radius: 5%;
+  padding: 1.7% 0% 0% 1.7%;
+}
+
+.img {
+  height: 30%;
+  width: 35%;
+  margin-left: 65.5%;
+  margin-top: 35.5%;
+  background-color: transparent;
+}
+
+#heading {
+  background-color: transparent;
+  font-size: 1.5rem;
+  margin-bottom: 2%;
+  font-weight: 650;
+  margin-bottom: 2.8%;
+}
+
+#removebg {
+  background-color: transparent;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.fq {
+  margin-left: 10%;
+  color: white;
+  font-weight: 800;
+  margin-bottom: 1.8%;
+}
+
+.quesctionContainer {
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  height: 80vh;
+  width: 80vw;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: space-between;
+
+}
+
+.question {
+  padding-top: 1.2%;
+  padding-left: 3%;
+  color: white;
+  height: 10vh;
+  width: 500%;
+  font-size: 1.5rem;
+  font-weight: 100;
+  background-color: #2b2a34;
+
+
+}
+
+.question:hover {
+  background-color: #535163;
+  animation-delay: 1s;
+}
+
+.plus1 {
+  display: inline;
+  color: white;
+  font-size: 4rem;
+  font-weight: 900;
+  margin-left: 15.8%;
+  background-color: transparent;
+}
+
+.plus2 {
+  display: inline;
+  color: white;
+  font-size: 4rem;
+  font-weight: 900;
+  margin-left: 13.8%;
+  background-color: transparent;
+}
+
+.plus3 {
+  display: inline;
+  color: white;
+  font-size: 4rem;
+  font-weight: 900;
+  margin-left: 15.3%;
+  background-color: transparent;
+}
+
+.plus4 {
+  display: inline;
+  color: white;
+  font-size: 4rem;
+  font-weight: 900;
+  margin-left: 15.7%;
+  background-color: transparent;
+}
+
+.plus5 {
+  display: inline;
+  color: white;
+  font-size: 4rem;
+  font-weight: 900;
+  margin-left: 13.8%;
+  background-color: transparent;
+}
+
+.plus6 {
+  display: inline;
+  color: white;
+  font-size: 4rem;
+  font-weight: 900;
+  margin-left: 14.6%;
+  background-color: transparent;
+}
+
+.lastparagraph{
+  color: white;
+  margin-top: 4%;
+  margin-left: 32%;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+#MemberLogin {
+  display: flex;
+  height: 10vh;
+  position: absolute;
+  margin-left: 30%;
+  margin-top: 1.2%;
+  color: white;
+}
+.callnumber{
+  margin-top: 5%;
+  margin-bottom: 3%;
+  color: white;
+  font-size: 1.1rem;
+  margin-left: 10%;
+}
+
+.footer{
+  display: flex;
+  position: relative;
+  height: 40vh;
+  width: 60vw;
+
+  margin-left: 10%;
+  
+}
+
+.subfooter{
+  
+  height: inherit;
+  width: 30%;
+  color: rgb(219, 211, 211);
+  justify-content: space-between; 
+}
+.subfooter p{
+  font-size: 1rem;
+  font-weight: 100;
+  text-decoration: underline;
+  margin-top: 7%;
+}
